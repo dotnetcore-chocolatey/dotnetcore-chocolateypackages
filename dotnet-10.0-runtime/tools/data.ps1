@@ -1,10 +1,10 @@
 ﻿@{
     PackageName = 'dotnet-10.0-runtime'
-    Url = 'https://builds.dotnet.microsoft.com/dotnet/Runtime/10.0.14/dotnet-runtime-10.0.14-win-x86.exe'
-    Checksum = 'a176eb5c954ccda839a62d9604ea4e79eee1d76166999708c70aa473975fa4472c6220c4910cf06705081ef5d4f2a7eb2ebe95d3e12b82c290b5b28932e4c5fa'
+    Url = 'https://builds.dotnet.microsoft.com/dotnet/Runtime/10.0.15/dotnet-runtime-10.0.15-win-x86.exe'
+    Checksum = '4f38cf2bfa253505fb3952479347be26135d22ece4ff486b48954401dc3060a45b0dd4ee9d3d359bc7e15acc896b3ae8798ac10095105291bf906e2d6d4bab1b'
     ChecksumType = 'sha512'
-    Url64 = 'https://builds.dotnet.microsoft.com/dotnet/Runtime/10.0.14/dotnet-runtime-10.0.14-win-x64.exe'
-    Checksum64 = '6277b0feac2ec312276ec62ccaaec7fb49a22baa0c4157d0418eb4bfc7c443fa90aa06318725c113da1ea19343b5a315749825299a71e34010f4554496cf36e8'
+    Url64 = 'https://builds.dotnet.microsoft.com/dotnet/Runtime/10.0.15/dotnet-runtime-10.0.15-win-x64.exe'
+    Checksum64 = 'c202a6721d66f49086e087a58e31c448062b0718fdd66b31807d7b2b31673adae5d3ccb36fc7451e113172ce59913d6c8034a35d5cc1cf6b079d5b544f1f425b'
     ChecksumType64 = 'sha512'
     AdditionalArgumentsToInstaller = $null
 }

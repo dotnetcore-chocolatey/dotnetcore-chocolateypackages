@@ -1,10 +1,10 @@
 ﻿@{
     PackageName = 'dotnet-9.0-aspnetruntime'
-    Url = 'https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/9.0.22/aspnetcore-runtime-9.0.22-win-x86.exe'
-    Checksum = 'c93e09eed18f5862a7c6ca13675c038f6e8f3d2b636effa2798183a9616cde756cdd4c2519dcd8de4619c334cd1ada497b0d74c5490d04ff645342f81676e408'
+    Url = 'https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/9.0.23/aspnetcore-runtime-9.0.23-win-x86.exe'
+    Checksum = 'bdfa95ece60053f0b648111dae1e85c6c180f9bc4364d1a839a7026e21976a0cbfbfc68bbfb1acb35e87ec8a2644cad3f68548b98c575b1e96287b56a8c4f8c6'
     ChecksumType = 'sha512'
-    Url64 = 'https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/9.0.22/aspnetcore-runtime-9.0.22-win-x64.exe'
-    Checksum64 = 'a993b56645d583c203c49ae48eb7233f9ea6d56581a51269154144613b9803f58d2163b8d61d469d5bf315b1337e6102862940ef7aa6cd91e0ca3c699969a901'
+    Url64 = 'https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/9.0.23/aspnetcore-runtime-9.0.23-win-x64.exe'
+    Checksum64 = '9a9184ff29892c16eaec1223ad0b2d5c1143067839720b6ff53811ae81ecf182a02e0fc302e0810a70e90d836d6f1e633d57031f55d3f000283de23ca4990663'
     ChecksumType64 = 'sha512'
     AdditionalArgumentsToInstaller = $null
 }

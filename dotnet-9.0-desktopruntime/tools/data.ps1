@@ -1,10 +1,10 @@
 ﻿@{
     PackageName = 'dotnet-9.0-desktopruntime'
-    Url = 'https://builds.dotnet.microsoft.com/dotnet/WindowsDesktop/9.0.22/windowsdesktop-runtime-9.0.22-win-x86.exe'
-    Checksum = 'd1f1690edc73bf983d48708aa50bf69b14abad53248ec50b97885bc072caf320c1a186751fa437a4dac3db8f31a92972f5f5d91c204cae9b631b2d72f0a892c2'
+    Url = 'https://builds.dotnet.microsoft.com/dotnet/WindowsDesktop/9.0.23/windowsdesktop-runtime-9.0.23-win-x86.exe'
+    Checksum = 'a728178da6c01241f8f84bd68c4b070a4b23b4fdc89a77304be7cdffe7ec742eb5aa997205c80119f2f97ec532a6672131623affa0f8feda86ab960c2bcf0248'
     ChecksumType = 'sha512'
-    Url64 = 'https://builds.dotnet.microsoft.com/dotnet/WindowsDesktop/9.0.22/windowsdesktop-runtime-9.0.22-win-x64.exe'
-    Checksum64 = 'fdecb403754ddd0d55258e152edc6bd9b5b8f76ecc16f3988690d48152158f2fe96469f0b6acaff9ef467092729f988a7e89f2044e12dc9553523052be25a68e'
+    Url64 = 'https://builds.dotnet.microsoft.com/dotnet/WindowsDesktop/9.0.23/windowsdesktop-runtime-9.0.23-win-x64.exe'
+    Checksum64 = 'a68fe700452b90fb419d6fd7980453387a60d7dba53850a19d26d1c8b0999c031b918a7406689c91cec41ad797c7d2902d40c0f33aedfd52d40769d355b0a272'
     ChecksumType64 = 'sha512'
     AdditionalArgumentsToInstaller = $null
 }

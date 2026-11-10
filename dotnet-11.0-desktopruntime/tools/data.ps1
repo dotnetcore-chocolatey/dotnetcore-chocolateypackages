@@ -1,10 +1,10 @@
 ﻿@{
     PackageName = 'dotnet-11.0-desktopruntime'
-    Url = 'https://builds.dotnet.microsoft.com/dotnet/WindowsDesktop/11.0.0-rc.3.26522.148/windowsdesktop-runtime-11.0.0-rc.3.26522.148-win-x86.exe'
-    Checksum = '7abc521d8bda2eb8152d8af12c017ff8e2b478c886c6e2d938a2fa7e9e66d70e76138a90c8f9cc02397b42aee284bae642f7e75d030eec82c70cf3b0a9a56a1f'
+    Url = 'https://builds.dotnet.microsoft.com/dotnet/WindowsDesktop/11.0.0/windowsdesktop-runtime-11.0.0-win-x86.exe'
+    Checksum = 'f00eba69062f8b1c8a3eb496d4a874558282f6680af3064e495997c0ddfa7c494e6876d9fd91f5fe9245219e87268962c81182323ddd09acf4554c018d282342'
     ChecksumType = 'sha512'
-    Url64 = 'https://builds.dotnet.microsoft.com/dotnet/WindowsDesktop/11.0.0-rc.3.26522.148/windowsdesktop-runtime-11.0.0-rc.3.26522.148-win-x64.exe'
-    Checksum64 = 'b344e3a2545b7ac4fe2733cfd1ff26706b87cbe834e12413e8d0b8dc444b2409da0e3d4c3ee6e58a65e6d7ab77628d5653864dafce12656ce1ae964fd451e0dc'
+    Url64 = 'https://builds.dotnet.microsoft.com/dotnet/WindowsDesktop/11.0.0/windowsdesktop-runtime-11.0.0-win-x64.exe'
+    Checksum64 = 'ca20dba0c69dd6ae3932d2a42beeeecc4f4ece0be084f9921b001c8acd4ece7999df73ede76b87b6ae0d34974112ddd1c828fafad487df27c25e59e7f794c059'
     ChecksumType64 = 'sha512'
     AdditionalArgumentsToInstaller = $null
 }

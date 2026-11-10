@@ -1,10 +1,10 @@
 ﻿@{
     PackageName = 'dotnet-8.0-sdk-1xx'
-    Url = 'https://builds.dotnet.microsoft.com/dotnet/Sdk/8.0.133/dotnet-sdk-8.0.133-win-x86.exe'
-    Checksum = '30e303bcf2d0377430d520848e0caf63bb07a617745353b56b2f9649ce7820a7de4029600dd7015070da8b013dfd830a6527f76928a2ea0ae680055b3792a574'
+    Url = 'https://builds.dotnet.microsoft.com/dotnet/Sdk/8.0.134/dotnet-sdk-8.0.134-win-x86.exe'
+    Checksum = 'cde86d45f4d51d81ecbb50ab4075b30b8a6e06a4af7b95efed86db088ba28a16e1b4d591af1b20eb1cf9059d2f783eb31058bb7ddc08a8613a843f8126c1c8be'
     ChecksumType = 'sha512'
-    Url64 = 'https://builds.dotnet.microsoft.com/dotnet/Sdk/8.0.133/dotnet-sdk-8.0.133-win-x64.exe'
-    Checksum64 = 'c2b3c972f76487453b85bf793fa07ef733e59604eae3c7d67de1effe6852e14090427a5ee6bb5553111d36b2ebf6f27c5b666ecef1486242291317251dac1c3f'
+    Url64 = 'https://builds.dotnet.microsoft.com/dotnet/Sdk/8.0.134/dotnet-sdk-8.0.134-win-x64.exe'
+    Checksum64 = '504d8ddf024ed058ab635e2d53b965e27a4416eb2ab559f21ef18c9cac7ffa73a831539ae2cbb4a82ebe3e1de23947abdd62379331a8452b8c7ca34a33e82b55'
     ChecksumType64 = 'sha512'
     AdditionalArgumentsToInstaller = $null
 }
