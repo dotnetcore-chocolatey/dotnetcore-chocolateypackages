@@ -1,10 +1,10 @@
 ﻿@{
     PackageName = 'dotnet-10.0-sdk-1xx'
-    Url = 'https://builds.dotnet.microsoft.com/dotnet/Sdk/10.0.115/dotnet-sdk-10.0.115-win-x86.exe'
-    Checksum = '15174b2b02f949c0628e1e37953441a07e53a8de5b594adfae351f6019db3ffaae9c8d498b75cd5157e41c841ca465375e4e03916e2a861ddf99e316ab3e841f'
+    Url = 'https://builds.dotnet.microsoft.com/dotnet/Sdk/10.0.116/dotnet-sdk-10.0.116-win-x86.exe'
+    Checksum = '6ca6013e4382fa3277b6dd6f88201a924584e882bc53b74bd066e07e418334c4ffdf416dd9bbcf1a7699a36c814f9eb6ade1c11b5153f87b4b25369de9e1d3f5'
     ChecksumType = 'sha512'
-    Url64 = 'https://builds.dotnet.microsoft.com/dotnet/Sdk/10.0.115/dotnet-sdk-10.0.115-win-x64.exe'
-    Checksum64 = '54aff4ff5d4736fa9202177dfb46480a18d1187ab1398c3aee78fc122297e8c71dec3f9ba13b1373769eccbc3eaeb87d14c2cf79c087ee2216fe2f94ccee79e7'
+    Url64 = 'https://builds.dotnet.microsoft.com/dotnet/Sdk/10.0.116/dotnet-sdk-10.0.116-win-x64.exe'
+    Checksum64 = 'd0c2bf72b116f6feb124b3db26ceed2bab90095055246843a8f1ded11f5da190f6a817f571da4376acdf72a88d5d91fea3f819edd5dad6acbc99d59a25683608'
     ChecksumType64 = 'sha512'
     AdditionalArgumentsToInstaller = $null
 }

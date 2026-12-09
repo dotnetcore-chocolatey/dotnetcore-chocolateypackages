@@ -1,10 +1,10 @@
 ﻿@{
     PackageName = 'dotnet-11.0-aspnetruntime'
-    Url = 'https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/11.0.0/aspnetcore-runtime-11.0.0-win-x86.exe'
-    Checksum = '749e063f3a70c1bc9b938cbfe8af0641e5502d19b10d3ae2b7f0adf5adc7305b260381661e654cf8d5161399d652c2791df50d5b17f05a60e4f2241e549c6456'
+    Url = 'https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/11.0.1/aspnetcore-runtime-11.0.1-win-x86.exe'
+    Checksum = '5c6cbb45bc94e1653af4ccf26668cd77edc27b7aeb7d8497bca0b647c2ae8baea87f460437eb87f7c0938a5c79b308e7b6e940776e7a63e57e446db613c5748b'
     ChecksumType = 'sha512'
-    Url64 = 'https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/11.0.0/aspnetcore-runtime-11.0.0-win-x64.exe'
-    Checksum64 = 'b8747ec00fa0332f55a7e2681b3d5e2e29107b852d2e2084229ce12d7b3d6fecf9d1161913fac85407d82e4e01de8da03d142666c9916da8ba1a86a5533bb916'
+    Url64 = 'https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/11.0.1/aspnetcore-runtime-11.0.1-win-x64.exe'
+    Checksum64 = 'd2818a55e775197fb8babfc028d05e94623f1a8a7816bd0fb31996d5a50cc861f0d0a7f79676c2ca1b95f5d541629296cdf29b2bd5aa9bdca7db8b42d7a10488'
     ChecksumType64 = 'sha512'
     AdditionalArgumentsToInstaller = $null
 }

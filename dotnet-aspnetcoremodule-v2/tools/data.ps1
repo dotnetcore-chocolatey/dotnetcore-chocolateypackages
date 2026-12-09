@@ -1,10 +1,10 @@
 ﻿@{
     PackageName = 'dotnet-aspnetcoremodule-v2'
-    Url = 'https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/11.0.0/dotnet-hosting-11.0.0-win.exe'
-    Checksum = 'ecba8c627d389bc07e8d5900d217cf1a05a0d814c2f3bacf218a49a5dbd2ac1ac2d5907c1934f2e858c346a2c8b34bf0bb5e6ee70d38a004332746decab4eab1'
+    Url = 'https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/11.0.1/dotnet-hosting-11.0.1-win.exe'
+    Checksum = '4038270e0b243e3d580f9503a22cfb97844009a9e8119555d46c87088655315b8d80652bb7c0a0611d0474ae07b30b29c3d863155a54faa05c6aa26332fe380c'
     ChecksumType = 'sha512'
-    Url64 = 'https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/11.0.0/dotnet-hosting-11.0.0-win.exe'
-    Checksum64 = 'ecba8c627d389bc07e8d5900d217cf1a05a0d814c2f3bacf218a49a5dbd2ac1ac2d5907c1934f2e858c346a2c8b34bf0bb5e6ee70d38a004332746decab4eab1'
+    Url64 = 'https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/11.0.1/dotnet-hosting-11.0.1-win.exe'
+    Checksum64 = '4038270e0b243e3d580f9503a22cfb97844009a9e8119555d46c87088655315b8d80652bb7c0a0611d0474ae07b30b29c3d863155a54faa05c6aa26332fe380c'
     ChecksumType64 = 'sha512'
     AdditionalArgumentsToInstaller = 'OPT_NO_RUNTIME=1 OPT_NO_SHAREDFX=1'
 }
